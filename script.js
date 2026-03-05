@@ -5,7 +5,7 @@
 
 // ✅ per i multipli di 5 stampi “Buzz” al posto del numero
 
-// Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz.
+// ✅ Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz.
 
 
 // FizzBuzz
@@ -20,6 +20,9 @@ for (let i = 1; i <= 100; i++) {
     } else if (i % 5 === 0) {
         console.log("Buzz");
         // Se i è un multiplo di 5, stampa "Buzz"
+    } else if (i % 3 === 0 && i % 5 === 0) {
+        console.log("FizzBuzz");
+        // Se i è un multiplo di 3 e di 5, stampa "FizzBuzz"
     } 
 
 }
