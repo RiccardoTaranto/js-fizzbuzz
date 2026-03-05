@@ -23,7 +23,10 @@ for (let i = 1; i <= 100; i++) {
     } else if (i % 3 === 0 && i % 5 === 0) {
         console.log("FizzBuzz");
         // Se i è un multiplo di 3 e di 5, stampa "FizzBuzz"
-    } 
+    } else {
+        console.log(i);
+        // Altrimenti, stampa il numero
+    }
 
 }
 
