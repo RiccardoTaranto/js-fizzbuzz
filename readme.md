@@ -10,8 +10,3 @@ Prima di partire a scrivere codice poniamoci qualche domanda:
 Consigli del giorno:
 scriviamo sempre prima dei commenti in italiano per capire cosa vogliamo fare,
 proviamo ad immaginare le operazioni che vogliamo far svolgere al nostro programma così come lo faremmo "a mano",
-
-
-
-
-
